@@ -3359,6 +3359,188 @@
         "zh": "主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。",
         "en": "Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed."
       }
+    },
+    {
+      "slug": "modelflare",
+      "name": {
+        "zh": "Modelflare",
+        "en": "Modelflare"
+      },
+      "vendor": {
+        "zh": "—",
+        "en": "—"
+      },
+      "desc": {
+        "zh": "OpenAI 兼容的 AI API 网关，一个 Key 调用 GPT、Claude、Gemini 等模型，按分组计价。",
+        "en": "OpenAI-compatible AI API gateway: one key for GPT, Claude, Gemini and more, priced per model group."
+      },
+      "category": "aggregator",
+      "type": "aggregator",
+      "url": "https://modelflare.dev/pricing",
+      "currency": "USD",
+      "pricing": [
+        {
+          "model": "GPT-6 Astra",
+          "family": "openai",
+          "input": 0.8,
+          "output": 4.0,
+          "context": "1M",
+          "note": {
+            "zh": "openai-stable 分组价；上下文 ≤272K 档",
+            "en": "openai-stable group rate; context <=272K tier"
+          }
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "family": "openai",
+          "input": 0.16,
+          "output": 0.8,
+          "context": "1M",
+          "note": {
+            "zh": "openai-stable 分组价；上下文 ≤272K 档",
+            "en": "openai-stable group rate; context <=272K tier"
+          }
+        },
+        {
+          "model": "Claude Opus 5.5",
+          "family": "claude",
+          "input": 1.26,
+          "output": 6.3,
+          "context": "1M",
+          "note": {
+            "zh": "claude-stable 分组价",
+            "en": "claude-stable group rate"
+          }
+        },
+        {
+          "model": "Claude Sonnet 5",
+          "family": "claude",
+          "input": 0.63,
+          "output": 3.15,
+          "context": "1M",
+          "note": {
+            "zh": "claude-stable 分组价",
+            "en": "claude-stable group rate"
+          }
+        },
+        {
+          "model": "DeepSeek V4.1-Flash",
+          "family": "deepseek",
+          "input": 0.1807,
+          "output": 0.7229,
+          "context": "1M",
+          "note": {
+            "zh": "deepseek-stable 分组价",
+            "en": "deepseek-stable group rate"
+          }
+        },
+        {
+          "model": "DeepSeek V4-Pro",
+          "family": "deepseek",
+          "input": 0.8133,
+          "output": 2.4398,
+          "context": "1M",
+          "note": {
+            "zh": "deepseek-stable 分组价",
+            "en": "deepseek-stable group rate"
+          }
+        },
+        {
+          "model": "GLM-5.3",
+          "family": "glm",
+          "input": 0.6024,
+          "output": 2.1084,
+          "context": "1M",
+          "note": {
+            "zh": "glm-stable 分组价",
+            "en": "glm-stable group rate"
+          }
+        },
+        {
+          "model": "GLM-5.3-Flash",
+          "family": "glm",
+          "input": 0.0602,
+          "output": 0.2108,
+          "context": "1M",
+          "note": {
+            "zh": "glm-stable 分组价",
+            "en": "glm-stable group rate"
+          }
+        },
+        {
+          "model": "Kimi K3",
+          "family": "kimi",
+          "input": 1.9578,
+          "output": 9.7892,
+          "context": "1M",
+          "note": {
+            "zh": "kimi-stable 分组价",
+            "en": "kimi-stable group rate"
+          }
+        },
+        {
+          "model": "Qwen3.8 Max",
+          "family": "qwen",
+          "input": 1.4458,
+          "output": 4.3373,
+          "context": "1M",
+          "note": {
+            "zh": "qwen-stable 分组价",
+            "en": "qwen-stable group rate"
+          }
+        },
+        {
+          "model": "Gemini 4 Argon",
+          "family": "google",
+          "input": 0.6,
+          "output": 3.0,
+          "context": "1M",
+          "note": {
+            "zh": "gemini-stable 分组价",
+            "en": "gemini-stable group rate"
+          }
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "family": "google",
+          "input": 0.225,
+          "output": 1.125,
+          "context": "1M",
+          "note": {
+            "zh": "gemini-stable 分组价",
+            "en": "gemini-stable group rate"
+          }
+        },
+        {
+          "model": "Grok 4.7",
+          "family": "xai",
+          "input": 0.22,
+          "output": 0.66,
+          "context": "500K",
+          "note": {
+            "zh": "grok-stable 分组价",
+            "en": "grok-stable group rate"
+          }
+        }
+      ],
+      "cache": {
+        "zh": "",
+        "en": ""
+      },
+      "free_tier": {
+        "zh": "",
+        "en": ""
+      },
+      "min_recharge": "",
+      "monthly_visits": null,
+      "traffic_month": "",
+      "tags": [
+        "multi-model"
+      ],
+      "notes": {
+        "zh": "价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。",
+        "en": "Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently."
+      }
     }
   ]
 }

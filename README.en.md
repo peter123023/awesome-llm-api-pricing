@@ -59,6 +59,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $10 | $50 | 1M | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $10 | $50 | 1M | Cache read $1; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $10 | $50 | 1M | Cache read $1; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.8 | $4 | 1M | openai-stable group rate; context <=272K tier; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ### GPT-6.1 Sol
 
@@ -77,6 +78,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $2 | $10 | 1M | Matches official price; GPT-6.1 Terra also listed at $1/$5; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $2 | $10 | 1M | Cache read $0.1; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $2 | $10 | 1M | Cache read $0.1; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.16 | $0.8 | 1M | openai-stable group rate; context <=272K tier; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ### GPT-6 Luna
 
@@ -116,6 +118,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $4 | $20 | 1M | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $4 | $20 | 1M | Cache read $0.2; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $4 | $20 | 1M | Cache read $0.2; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $1.26 | $6.3 | 1M | claude-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ### Claude Sonnet 5
 
@@ -136,6 +139,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $2 | $10 | 1M | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $2 | $10 | 1M | Cache read $0.2; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $2 | $10 | 1M | Cache read $0.2; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.63 | $3.15 | 1M | claude-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ## DeepSeek
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -163,6 +167,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $0.3 | $1.2 | 1M | Listed at the official USD rate; One key for 1000+ models; mainstream models listed at official rates. |
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $0.3 | $1.2 | 1M | Cache read $0.006; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $0.3 | $1.2 | 1M | Cache read $0.006; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.1807 | $0.7229 | 1M | deepseek-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ### DeepSeek V4-Pro
 
@@ -185,6 +190,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $1.6 | $3.2 | 1M | Cache read $0.135; 0813 release also listed at $1.32/$3.96; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $1.32 | $3.96 | 1M | Cache read $0.044; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $1.74 | $3.96 | 1M | Cache read $0.145; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.8133 | $2.4398 | 1M | deepseek-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ## GLM (Zhipu)
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -209,6 +215,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $1.4 | $4.4 | 1M | Cache read $0.26; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $1.4 | $4.396 | 1M | Cache read $0.259; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $1.1429 | $4 | 1M | Self-set pricing, differs from the official list; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.6024 | $2.1084 | 1M | glm-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ### GLM-5.3-Flash
 
@@ -228,6 +235,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[Vercel AI Gateway](https://vercel.com/ai-gateway/models)** | Aggregator | — | $0.15 | $0.5 | 1M | Zero markup, upstream price passed through; fast/batch variants billed separately; Trace Drains, ZDR and similar are per-request add-ons, not token pricing. |
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $0.15 | $0.5 | 1M | FlashX also listed at $0.37/$1.25; One key for 1000+ models; mainstream models listed at official rates. |
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $0.15 | $0.5 | 1M | Cache read $0.03; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.0602 | $0.2108 | 1M | glm-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ## Qwen (Alibaba)
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -251,6 +259,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $2 | $6 | 1M | Cache read $0.25; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $1.65 | $4.95 | 1M | Cache read $0.20625; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $1.7143 | $5.1429 | 1M | Cache read $0.342857; self-set pricing; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $1.4458 | $4.3373 | 1M | qwen-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ## Kimi (Moonshot)
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -274,6 +283,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $3 | $15 | 1M | Cache read $0.3, cache write $3; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $3 | $15 | 1M | Cache read $0.3; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $3 | $15 | 1M | Cache read $0.3; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $1.9578 | $9.7892 | 1M | kimi-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ## Google Gemini
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -293,6 +303,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $2 | $10 | 1M | Matches the official intro price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $2 | $10 | 1M | Cache read $0.1; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $2 | $10 | 1M | Matches the official intro price; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.6 | $3 | 1M | gemini-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ### Gemini 3.8 Flash
 
@@ -310,6 +321,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $0.75 | $3.75 | 1M | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $0.75 | $3.75 | 1M | Cache read $0.075; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $0.75 | $3.75 | 1M | Cache read $0.075; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.225 | $1.125 | 1M | gemini-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ## xAI (Grok)
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -329,6 +341,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $2 | $6 | 500K | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $2 | $6 | 500K | Cache read $0.5; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $2 | $6 | 500K | Cache read $0.5; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[Modelflare](https://modelflare.dev/pricing)** | Aggregator | — | $0.22 | $0.66 | 500K | grok-stable group rate; Prices are the *-stable group input rates on https://modelflare.dev/pricing (checked 2026-12-01); output = input x completion_ratio from the public /api/pricing. Other groups (premium, enterprise, award, first-topup) are priced differently. |
 
 ## Embeddings
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -414,6 +427,7 @@ Relays are tempting on price but carry "shell-model / degraded-quality" risk —
 - **[Novita AI](https://novita.ai/pricing)** [Aggregator] — Inference platform focused on open-weight models, with prices exposed via its public /v1/models endpoint. · monthly visits 303K（2026-09） · [website](https://novita.ai)
 - **[APIYI](https://docs.apiyi.com/models)** [Relay] — Chinese relay gateway converting USD list prices to CNY at a fixed 1:7 rate. · monthly visits 433K（2026-09） · [website](https://docs.apiyi.com)
 - **[LaoZhang API](https://docs.laozhang.ai/en/models)** [Relay] — Developer-facing relay gateway publishing its model catalog and per-1M-token prices in its docs. · monthly visits 325K（2026-09） · [website](https://docs.laozhang.ai)
+- **[Modelflare](https://modelflare.dev/pricing)** [Aggregator] — OpenAI-compatible AI API gateway: one key for GPT, Claude, Gemini and more, priced per model group. · monthly visits unverified · [website](https://modelflare.dev)
 
 ---
 
