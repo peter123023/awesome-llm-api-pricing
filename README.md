@@ -59,6 +59,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $10 | $50 | 1M | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $10 | $50 | 1M | 缓存读 $1；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $10 | $50 | 1M | 缓存读 $1；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.8 | $4 | 1M | openai-stable 分组价；上下文 ≤272K 档；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ### GPT-6.1 Sol
 
@@ -77,6 +78,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $2 | $10 | 1M | 与官方同价；另有 GPT-6.1 Terra $1/$5；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $2 | $10 | 1M | 缓存读 $0.1；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $2 | $10 | 1M | 缓存读 $0.1；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.16 | $0.8 | 1M | openai-stable 分组价；上下文 ≤272K 档；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ### GPT-6 Luna
 
@@ -116,6 +118,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $4 | $20 | 1M | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $4 | $20 | 1M | 缓存读 $0.2；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $4 | $20 | 1M | 缓存读 $0.2；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $1.26 | $6.3 | 1M | claude-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ### Claude Sonnet 5
 
@@ -136,6 +139,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $2 | $10 | 1M | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $2 | $10 | 1M | 缓存读 $0.2；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $2 | $10 | 1M | 缓存读 $0.2；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.63 | $3.15 | 1M | claude-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ## DeepSeek
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -163,6 +167,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $0.3 | $1.2 | 1M | 按官方美元价挂牌；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $0.3 | $1.2 | 1M | 缓存读 $0.006；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $0.3 | $1.2 | 1M | 缓存读 $0.006；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.1807 | $0.7229 | 1M | deepseek-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ### DeepSeek V4-Pro
 
@@ -185,6 +190,7 @@
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $1.6 | $3.2 | 1M | 缓存读 $0.135；另有 0813 版本 $1.32/$3.96；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $1.32 | $3.96 | 1M | 缓存读 $0.044；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $1.74 | $3.96 | 1M | 缓存读 $0.145；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.8133 | $2.4398 | 1M | deepseek-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ## GLM（智谱）
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -209,6 +215,7 @@
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $1.4 | $4.4 | 1M | 缓存读 $0.26；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $1.4 | $4.396 | 1M | 缓存读 $0.259；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $1.1429 | $4 | 1M | 自主定价，与官方牌价不同；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.6024 | $2.1084 | 1M | glm-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ### GLM-5.3-Flash
 
@@ -228,6 +235,7 @@
 | **[Vercel AI Gateway](https://vercel.com/ai-gateway/models)** | 聚合 | 待核实 | $0.15 | $0.5 | 1M | 零加价透传上游价；fast / batch 变体另行计价；Trace Drains、ZDR 等按请求收费，不属 token 价。 |
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $0.15 | $0.5 | 1M | 另有 FlashX $0.37/$1.25；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $0.15 | $0.5 | 1M | 缓存读 $0.03；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.0602 | $0.2108 | 1M | glm-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ## Qwen（阿里）
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -251,6 +259,7 @@
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $2 | $6 | 1M | 缓存读 $0.25；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $1.65 | $4.95 | 1M | 缓存读 $0.20625；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $1.7143 | $5.1429 | 1M | 缓存读 $0.342857；自主定价；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $1.4458 | $4.3373 | 1M | qwen-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ## Kimi（月之暗面）
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -274,6 +283,7 @@
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $3 | $15 | 1M | 缓存读 $0.3、缓存写 $3；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $3 | $15 | 1M | 缓存读 $0.3；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $3 | $15 | 1M | 缓存读 $0.3；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $1.9578 | $9.7892 | 1M | kimi-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ## Google Gemini
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -293,6 +303,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $2 | $10 | 1M | 与官方介绍价同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $2 | $10 | 1M | 缓存读 $0.1；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $2 | $10 | 1M | 与官方介绍价同价；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.6 | $3 | 1M | gemini-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ### Gemini 3.8 Flash
 
@@ -310,6 +321,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $0.75 | $3.75 | 1M | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $0.75 | $3.75 | 1M | 缓存读 $0.075；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $0.75 | $3.75 | 1M | 缓存读 $0.075；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.225 | $1.125 | 1M | gemini-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ## xAI（Grok）
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -329,6 +341,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $2 | $6 | 500K | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $2 | $6 | 500K | 缓存读 $0.5；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $2 | $6 | 500K | 缓存读 $0.5；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[Modelflare](https://modelflare.dev/pricing)** | 聚合 | 待核实 | $0.22 | $0.66 | 500K | grok-stable 分组价；价格取自 https://modelflare.dev/pricing 各模型对应 *-stable 分组的输入单价（2026-12-01 核对）；输出价 = 输入价 × 公开 /api/pricing 中的 completion_ratio。同一模型在其他分组（如 premium、enterprise、award、first-topup）价格不同。 |
 
 ## 向量嵌入
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -414,6 +427,7 @@
 - **[Novita AI](https://novita.ai/pricing)** [聚合] — 以开源权重模型为主的推理平台，价格由公开 /v1/models 接口直接给出。 · 月访问 30 万（2026-09） · [官网](https://novita.ai)
 - **[API易 APIYI](https://docs.apiyi.com/models)** [中转] — 国内中转网关，按 1:7 固定汇率把美元牌价折算成人民币。 · 月访问 43 万（2026-09） · [官网](https://docs.apiyi.com)
 - **[LaoZhang API](https://docs.laozhang.ai/en/models)** [中转] — 面向开发者的中转网关，模型目录与每 1M tokens 单价在文档页公开。 · 月访问 33 万（2026-09） · [官网](https://docs.laozhang.ai)
+- **[Modelflare](https://modelflare.dev/pricing)** [聚合] — OpenAI 兼容的 AI API 网关，一个 Key 调用 GPT、Claude、Gemini 等模型，按分组计价。 · 月访问 待核实 · [官网](https://modelflare.dev)
 
 ---
 
