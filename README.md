@@ -18,8 +18,8 @@
 
 - [OpenAI](#openai)：[GPT-6 Astra](#gpt-6-astra) · [GPT-6.1 Sol](#gpt-61-sol) · [GPT-6 Luna](#gpt-6-luna)
 - [Claude（Anthropic）](#claudeanthropic)：[Claude Opus 5.5](#claude-opus-55) · [Claude Sonnet 5](#claude-sonnet-5)
-- [DeepSeek](#deepseek)：[DeepSeek V4.1-Flash](#deepseek-v41-flash) · [DeepSeek V4-Pro](#deepseek-v4-pro)
-- [GLM（智谱）](#glm智谱)：[GLM-5.3](#glm-53) · [GLM-5.3-Flash](#glm-53-flash)
+- [DeepSeek](#deepseek)：[DeepSeek V4.1-Flash](#deepseek-v41-flash) · [DeepSeek V4-Pro](#deepseek-v4-pro) · [DeepSeek V4.1 Flash](#deepseek-v41-flash)
+- [GLM（智谱）](#glm智谱)：[GLM-5.3](#glm-53) · [GLM-5.3-Flash](#glm-53-flash) · [GLM-5.3 Flash](#glm-53-flash)
 - [Qwen（阿里）](#qwen阿里)：[Qwen3.8 Max](#qwen38-max)
 - [Kimi（月之暗面）](#kimi月之暗面)：[Kimi K3](#kimi-k3)
 - [Google Gemini](#google-gemini)：[Gemini 4 Argon](#gemini-4-argon) · [Gemini 3.8 Flash](#gemini-38-flash)
@@ -59,6 +59,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $10 | $50 | 1M | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $10 | $50 | 1M | 缓存读 $1；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $10 | $50 | 1M | 缓存读 $1；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | 聚合 | 待核实 | $0.3663 | $1.83 | 1.05M | 最低在售价；近 7 天成交均价 $0.4500 / $1.80；价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。 |
 
 ### GPT-6.1 Sol
 
@@ -136,6 +137,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $2 | $10 | 1M | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $2 | $10 | 1M | 缓存读 $0.2；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $2 | $10 | 1M | 缓存读 $0.2；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | 聚合 | 待核实 | $1.17 | $5.87 | 1M | 最低在售价；价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。 |
 
 ## DeepSeek
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -186,6 +188,12 @@
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $1.32 | $3.96 | 1M | 缓存读 $0.044；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $1.74 | $3.96 | 1M | 缓存读 $0.145；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
 
+### DeepSeek V4.1 Flash
+
+| 渠道 | 类型 | 月访问 | 输入 | 输出 | 上下文 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | 聚合 | 待核实 | $0.0025 | $0.009 | 1049K | 最低在售价；近 7 天成交均价 $0.0443 / $0.1639；价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。 |
+
 ## GLM（智谱）
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
 
@@ -229,6 +237,12 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $0.15 | $0.5 | 1M | 另有 FlashX $0.37/$1.25；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $0.15 | $0.5 | 1M | 缓存读 $0.03；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
 
+### GLM-5.3 Flash
+
+| 渠道 | 类型 | 月访问 | 输入 | 输出 | 上下文 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | 聚合 | 待核实 | $0.0014 | $0.0045 | 1049K | 最低在售价；价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。 |
+
 ## Qwen（阿里）
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
 
@@ -251,6 +265,7 @@
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $2 | $6 | 1M | 缓存读 $0.25；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $1.65 | $4.95 | 1M | 缓存读 $0.20625；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $1.7143 | $5.1429 | 1M | 缓存读 $0.342857；自主定价；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | 聚合 | 待核实 | $1.27 | $3.82 | 1M | 最低在售价；价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。 |
 
 ## Kimi（月之暗面）
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -274,6 +289,7 @@
 | **[Novita AI](https://novita.ai/pricing)** | 聚合 | 30 万 | $3 | $15 | 1M | 缓存读 $0.3、缓存写 $3；以开源权重模型为主，OpenAI、Claude、Gemini 系未挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $3 | $15 | 1M | 缓存读 $0.3；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $3 | $15 | 1M | 缓存读 $0.3；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | 聚合 | 待核实 | $0.1163 | $0.5962 | 1M | 最低在售价；价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。 |
 
 ## Google Gemini
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -310,6 +326,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $0.75 | $3.75 | 1M | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $0.75 | $3.75 | 1M | 缓存读 $0.075；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $0.75 | $3.75 | 1M | 缓存读 $0.075；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | 聚合 | 待核实 | $0.375 | $1.88 | 1049K | 最低在售价；价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。 |
 
 ## xAI（Grok）
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -329,6 +346,7 @@
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | 聚合 | 29 万 | $2 | $6 | 500K | 与官方同价；一个 Key 覆盖千余模型，主线模型按官方价挂牌。 |
 | **[API易 APIYI](https://docs.apiyi.com/models)** | 中转 | 43 万 | $2 | $6 | 500K | 缓存读 $0.5；官方费率透传，按 1:7 固定汇率收人民币，充值赠送后实际约 83–91 折。 |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | 中转 | 33 万 | $2 | $6 | 500K | 缓存读 $0.5；主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。 |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | 聚合 | 待核实 | $0.75 | $2.25 | 500K | 最低在售价；价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。 |
 
 ## 向量嵌入
 <p align="right"><a href="#目录">⬆ 回到顶部</a> · <a href="#许可证">⬇ 直达底部</a></p>
@@ -414,6 +432,7 @@
 - **[Novita AI](https://novita.ai/pricing)** [聚合] — 以开源权重模型为主的推理平台，价格由公开 /v1/models 接口直接给出。 · 月访问 30 万（2026-09） · [官网](https://novita.ai)
 - **[API易 APIYI](https://docs.apiyi.com/models)** [中转] — 国内中转网关，按 1:7 固定汇率把美元牌价折算成人民币。 · 月访问 43 万（2026-09） · [官网](https://docs.apiyi.com)
 - **[LaoZhang API](https://docs.laozhang.ai/en/models)** [中转] — 面向开发者的中转网关，模型目录与每 1M tokens 单价在文档页公开。 · 月访问 33 万（2026-09） · [官网](https://docs.laozhang.ai)
+- **[MartLLM](https://martllm.com/llm-api-pricing)** [聚合] — 卖家竞价的市场：同一模型多家在售，按最低报价成交。表价为 2026-12-24 的最低在售价，非挂牌价。聊天之外另有 268 个图像、561 个视频、42 个语音、75 个音乐模型。 · 月访问 待核实 · [官网](https://martllm.com)
 
 ---
 
