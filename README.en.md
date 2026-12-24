@@ -18,8 +18,8 @@
 
 - [OpenAI](#openai): [GPT-6 Astra](#gpt-6-astra) · [GPT-6.1 Sol](#gpt-61-sol) · [GPT-6 Luna](#gpt-6-luna)
 - [Claude (Anthropic)](#claude-anthropic): [Claude Opus 5.5](#claude-opus-55) · [Claude Sonnet 5](#claude-sonnet-5)
-- [DeepSeek](#deepseek): [DeepSeek V4.1-Flash](#deepseek-v41-flash) · [DeepSeek V4-Pro](#deepseek-v4-pro)
-- [GLM (Zhipu)](#glm-zhipu): [GLM-5.3](#glm-53) · [GLM-5.3-Flash](#glm-53-flash)
+- [DeepSeek](#deepseek): [DeepSeek V4.1-Flash](#deepseek-v41-flash) · [DeepSeek V4-Pro](#deepseek-v4-pro) · [DeepSeek V4.1 Flash](#deepseek-v41-flash)
+- [GLM (Zhipu)](#glm-zhipu): [GLM-5.3](#glm-53) · [GLM-5.3-Flash](#glm-53-flash) · [GLM-5.3 Flash](#glm-53-flash)
 - [Qwen (Alibaba)](#qwen-alibaba): [Qwen3.8 Max](#qwen38-max)
 - [Kimi (Moonshot)](#kimi-moonshot): [Kimi K3](#kimi-k3)
 - [Google Gemini](#google-gemini): [Gemini 4 Argon](#gemini-4-argon) · [Gemini 3.8 Flash](#gemini-38-flash)
@@ -59,6 +59,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $10 | $50 | 1M | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $10 | $50 | 1M | Cache read $1; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $10 | $50 | 1M | Cache read $1; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Aggregator | — | $0.3663 | $1.83 | 1.05M | Cheapest live offer; 7-day average paid $0.4500 / $1.80; Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0. |
 
 ### GPT-6.1 Sol
 
@@ -136,6 +137,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $2 | $10 | 1M | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $2 | $10 | 1M | Cache read $0.2; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $2 | $10 | 1M | Cache read $0.2; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Aggregator | — | $1.17 | $5.87 | 1M | Cheapest live offer; Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0. |
 
 ## DeepSeek
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -186,6 +188,12 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $1.32 | $3.96 | 1M | Cache read $0.044; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $1.74 | $3.96 | 1M | Cache read $0.145; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
 
+### DeepSeek V4.1 Flash
+
+| Channel | Type | Visits | Input | Output | Context | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Aggregator | — | $0.0025 | $0.009 | 1049K | Cheapest live offer; 7-day average paid $0.0443 / $0.1639; Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0. |
+
 ## GLM (Zhipu)
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
 
@@ -229,6 +237,12 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $0.15 | $0.5 | 1M | FlashX also listed at $0.37/$1.25; One key for 1000+ models; mainstream models listed at official rates. |
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $0.15 | $0.5 | 1M | Cache read $0.03; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
 
+### GLM-5.3 Flash
+
+| Channel | Type | Visits | Input | Output | Context | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Aggregator | — | $0.0014 | $0.0045 | 1049K | Cheapest live offer; Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0. |
+
 ## Qwen (Alibaba)
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
 
@@ -251,6 +265,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $2 | $6 | 1M | Cache read $0.25; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $1.65 | $4.95 | 1M | Cache read $0.20625; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $1.7143 | $5.1429 | 1M | Cache read $0.342857; self-set pricing; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Aggregator | — | $1.27 | $3.82 | 1M | Cheapest live offer; Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0. |
 
 ## Kimi (Moonshot)
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -274,6 +289,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[Novita AI](https://novita.ai/pricing)** | Aggregator | 303K | $3 | $15 | 1M | Cache read $0.3, cache write $3; Mostly open-weight models; no OpenAI, Claude or Gemini listings. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $3 | $15 | 1M | Cache read $0.3; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $3 | $15 | 1M | Cache read $0.3; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Aggregator | — | $0.1163 | $0.5962 | 1M | Cheapest live offer; Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0. |
 
 ## Google Gemini
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -310,6 +326,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $0.75 | $3.75 | 1M | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $0.75 | $3.75 | 1M | Cache read $0.075; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $0.75 | $3.75 | 1M | Cache read $0.075; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Aggregator | — | $0.375 | $1.88 | 1049K | Cheapest live offer; Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0. |
 
 ## xAI (Grok)
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -329,6 +346,7 @@ Organized **by model**: each model is a section, and the table lists every chann
 | **[AI/ML API](https://aimlapi.com/ai-ml-api-pricing)** | Aggregator | 292K | $2 | $6 | 500K | Matches official price; One key for 1000+ models; mainstream models listed at official rates. |
 | **[APIYI](https://docs.apiyi.com/models)** | Relay | 433K | $2 | $6 | 500K | Cache read $0.5; Passes through official rates, bills CNY at a fixed 1:7 rate; top-up bonuses bring the effective price to roughly 83–91%. |
 | **[LaoZhang API](https://docs.laozhang.ai/en/models)** | Relay | 325K | $2 | $6 | 500K | Cache read $0.5; Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed. |
+| **[MartLLM](https://martllm.com/llm-api-pricing)** | Aggregator | — | $0.75 | $2.25 | 500K | Cheapest live offer; Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0. |
 
 ## Embeddings
 <p align="right"><a href="#table-of-contents">⬆ Back to top</a> · <a href="#license">⬇ Jump to bottom</a></p>
@@ -414,6 +432,7 @@ Relays are tempting on price but carry "shell-model / degraded-quality" risk —
 - **[Novita AI](https://novita.ai/pricing)** [Aggregator] — Inference platform focused on open-weight models, with prices exposed via its public /v1/models endpoint. · monthly visits 303K（2026-09） · [website](https://novita.ai)
 - **[APIYI](https://docs.apiyi.com/models)** [Relay] — Chinese relay gateway converting USD list prices to CNY at a fixed 1:7 rate. · monthly visits 433K（2026-09） · [website](https://docs.apiyi.com)
 - **[LaoZhang API](https://docs.laozhang.ai/en/models)** [Relay] — Developer-facing relay gateway publishing its model catalog and per-1M-token prices in its docs. · monthly visits 325K（2026-09） · [website](https://docs.laozhang.ai)
+- **[MartLLM](https://martllm.com/llm-api-pricing)** [Aggregator] — A marketplace where sellers compete: each model has several offers and the cheapest live one is billed. Prices below are the cheapest offers on 2026-12-24, not list prices. Besides chat it also lists 268 image, 561 video, 42 speech and 75 music models. · monthly visits unverified · [website](https://martllm.com)
 
 ---
 

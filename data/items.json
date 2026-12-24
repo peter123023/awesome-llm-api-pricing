@@ -3359,6 +3359,133 @@
         "zh": "主流模型按官方价挂牌，GLM / Qwen 等为自主定价；DeepSeek V4.1-Flash 未挂牌。",
         "en": "Mainstream models at official rates, GLM / Qwen self-priced; DeepSeek V4.1-Flash not listed."
       }
+    },
+    {
+      "slug": "martllm",
+      "name": {
+        "zh": "MartLLM",
+        "en": "MartLLM"
+      },
+      "vendor": {
+        "zh": "美国（聚合）",
+        "en": "US (Aggregator)"
+      },
+      "type": "aggregator",
+      "desc": {
+        "zh": "卖家竞价的市场：同一模型多家在售，按最低报价成交。表价为 2026-12-24 的最低在售价，非挂牌价。聊天之外另有 268 个图像、561 个视频、42 个语音、75 个音乐模型。",
+        "en": "A marketplace where sellers compete: each model has several offers and the cheapest live one is billed. Prices below are the cheapest offers on 2026-12-24, not list prices. Besides chat it also lists 268 image, 561 video, 42 speech and 75 music models."
+      },
+      "category": "aggregator",
+      "url": "https://martllm.com/llm-api-pricing",
+      "currency": "USD",
+      "pricing": [
+        {
+          "model": "GPT-6 Astra",
+          "family": "openai",
+          "input": 0.3663,
+          "output": 1.83,
+          "context": "1.05M",
+          "note": {
+            "zh": "最低在售价；近 7 天成交均价 $0.4500 / $1.80",
+            "en": "Cheapest live offer; 7-day average paid $0.4500 / $1.80"
+          }
+        },
+        {
+          "model": "Claude Sonnet 5",
+          "family": "claude",
+          "input": 1.17,
+          "output": 5.87,
+          "context": "1M",
+          "note": {
+            "zh": "最低在售价",
+            "en": "Cheapest live offer"
+          }
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "family": "google",
+          "input": 0.375,
+          "output": 1.88,
+          "context": "1049K",
+          "note": {
+            "zh": "最低在售价",
+            "en": "Cheapest live offer"
+          }
+        },
+        {
+          "model": "Grok 4.7",
+          "family": "xai",
+          "input": 0.75,
+          "output": 2.25,
+          "context": "500K",
+          "note": {
+            "zh": "最低在售价",
+            "en": "Cheapest live offer"
+          }
+        },
+        {
+          "model": "DeepSeek V4.1 Flash",
+          "family": "deepseek",
+          "input": 0.0025,
+          "output": 0.009,
+          "context": "1049K",
+          "note": {
+            "zh": "最低在售价；近 7 天成交均价 $0.0443 / $0.1639",
+            "en": "Cheapest live offer; 7-day average paid $0.0443 / $0.1639"
+          }
+        },
+        {
+          "model": "GLM-5.3 Flash",
+          "family": "glm",
+          "input": 0.0014,
+          "output": 0.0045,
+          "context": "1049K",
+          "note": {
+            "zh": "最低在售价",
+            "en": "Cheapest live offer"
+          }
+        },
+        {
+          "model": "Qwen3.8 Max",
+          "family": "qwen",
+          "input": 1.27,
+          "output": 3.82,
+          "context": "1M",
+          "note": {
+            "zh": "最低在售价",
+            "en": "Cheapest live offer"
+          }
+        },
+        {
+          "model": "Kimi K3",
+          "family": "kimi",
+          "input": 0.1163,
+          "output": 0.5962,
+          "context": "1M",
+          "note": {
+            "zh": "最低在售价",
+            "en": "Cheapest live offer"
+          }
+        }
+      ],
+      "cache": {
+        "zh": "表中无单独缓存价，缓存按卖家各自的定价计",
+        "en": "No separate cache price in this table; caching is billed per seller"
+      },
+      "free_tier": {
+        "zh": "",
+        "en": ""
+      },
+      "min_recharge": "$5",
+      "tags": [
+        "aggregator",
+        "bid-priced",
+        "mcp"
+      ],
+      "notes": {
+        "zh": "价格随卖家进出变动，调用前可 quote 锁上限；失败请求 $0。",
+        "en": "Prices move as sellers come and go; a call can be quoted first to cap it. Failed requests are $0."
+      }
     }
   ]
 }
